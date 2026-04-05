@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mees Palace Cinemas | Jos - Movies • Arcade • Events</title>
+  <meta name="description" content="Jos' premier entertainment destination. 3D Digital Cinema with Dolby Sound, Arcade, Restaurant, Bar & Event Centre. Book tickets & spaces online.">
+  <style>
+    :root {
+      --red: #e50914;
+      --dark: #141414;
+      --gold: #f4c542;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: #0a0a0a;
+      color: #fff;
+      line-height: 1.6;
+    }
+    header {
+      background: rgba(20,20,20,0.95);
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      padding: 1rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #333;
+    }
+    .logo {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--red);
+      letter-spacing: -2px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 18px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: var(--red); }
+
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.75)), url('https://via.placeholder.com/1920x1080/1a1a1a/ffffff?text=Mees+Palace+3D+Cinema+Hall') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      padding: 0 5%;
+    }
+    .hero h1 {
+      font-size: 3.8rem;
+      margin-bottom: 1rem;
+      text-shadow: 0 4px 20px rgba(0,0,0,0.8);
+    }
+    .hero p {
+      font-size: 1.35rem;
+      max-width: 750px;
+      margin: 0 auto 2.5rem;
+    }
+    .btn {
+      background: var(--red);
+      color: white;
+      padding: 16px 36px;
+      border: none;
+      border-radius: 6px;
+      font-size: 1.15rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      transition: all 0.3s;
+    }
+    .btn:hover {
+      background: #ff1f2e;
+      transform: translateY(-3px);
+    }
+
+    section {
+      padding: 90px 5%;
+    }
+    h2 {
+      text-align: center;
+      font-size: 2.8rem;
+      margin-bottom: 3rem;
+      color: var(--gold);
+    }
+
+    .now-showing {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+    .movie-card {
+      background: #1f1f1f;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+    .movie-card:hover {
+      transform: scale(1.05);
+    }
+    .movie-card img {
+      width: 100%;
+      height: 380px;
+      object-fit: cover;
+    }
+    .movie-info {
+      padding: 20px;
+    }
+    .movie-info h3 { margin: 10px 0; font-size: 1.3rem; }
+
+    .magic-moments {
+      background: linear-gradient(135deg, #1a1a1a, #2a2a2a);
+    }
+    .combo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+    }
+    .combo-card {
+      background: #222;
+      border-radius: 12px;
+      padding: 25px;
+      text-align: center;
+      border: 2px solid transparent;
+      transition: all 0.4s;
+    }
+    .combo-card:hover {
+      border-color: var(--gold);
+      transform: translateY(-10px);
+    }
+    .combo-card h3 {
+      color: var(--gold);
+      margin: 15px 0;
+    }
+
+    .contact-bar {
+      background: #111;
+      padding: 25px;
+      text-align: center;
+      font-size: 1.15rem;
+    }
+
+    footer {
+      background: #0a0a0a;
+      padding: 70px 5% 40px;
+      text-align: center;
+      border-top: 1px solid #333;
+    }
+    .social a {
+      color: #ccc;
+      font-size: 1.9rem;
+      margin: 0 20px;
+      transition: color 0.3s;
+    }
+    .social a:hover { color: var(--red); }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">MEES PALACE</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#movies">Now Showing</a>
+      <a href="#magic">Magic Moments</a>
+      <a href="#events">Book Space</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div>
+      <h1>Jos' Ultimate Entertainment Destination</h1>
+      <p>3D Digital Cinema with Dolby Surround Sound • Arcade & Amusement Park • Restaurant & Bar • Events Centre<br>
+      Rayfield Resort Road, Jos • Open Daily 10:00 AM – 10:00 PM</p>
+      <a href="#movies" class="btn">See Movies & Book Tickets</a>
+    </div>
+  </section>
+
+  <!-- NOW SHOWING (Updated with current April schedule info) -->
+  <section id="movies">
+    <h2>Now Showing This Week</h2>
+    <div class="now-showing">
+      <div class="movie-card">
+        <img src="https://via.placeholder.com/300x400/333/fff?text=Protector" alt="Protector">
+        <div class="movie-info">
+          <h3>Protector</h3>
+          <p>Action • Screen 1 • Various Times</p>
+          <a href="#" class="btn" style="padding:10px 24px; font-size:1rem; margin-top:10px;">Book ₦3,500</a>
+        </div>
+      </div>
+      <div class="movie-card">
+        <img src="https://via.placeholder.com/300x400/333/fff?text=Mothers+of+Chibok" alt="Mothers of Chibok">
+        <div class="movie-info">
+          <h3>Mothers of Chibok</h3>
+          <p>Drama / Historical • Screen 2</p>
+          <a href="#" class="btn" style="padding:10px 24px; font-size:1rem; margin-top:10px;">Book ₦3,000</a>
+        </div>
+      </div>
+      <div class="movie-card">
+        <img src="https://via.placeholder.com/300x400/333/fff?text=The+Return+of+Arinzo" alt="Return of Arinzo">
+        <div class="movie-info">
+          <h3>The Return of Arinzo</h3>
+          <p>Drama • Screen 2</p>
+          <a href="#" class="btn" style="padding:10px 24px; font-size:1rem; margin-top:10px;">Book ₦3,200</a>
+        </div>
+      </div>
+      <!-- Add more cards from their weekly Instagram schedule as needed -->
+    </div>
+  </section>
+
+  <!-- UNIQUE: MEES MAGIC MOMENTS -->
+  <section id="magic" class="magic-moments">
+    <h2>Mees Magic Moments</h2>
+    <p style="text-align:center; max-width:800px; margin:0 auto 50px; font-size:1.2rem;">
+      Don't just watch a movie — create unforgettable experiences with our special combo packages.
+    </p>
+    <div class="combo-grid">
+      <div class="combo-card">
+        <h3>🎮 Date Night Escape</h3>
+        <p>2 Movie Tickets + Arcade Games (30 mins) + Popcorn & 2 Drinks</p>
+        <strong style="color:var(--gold); font-size:1.4rem;">₦12,000</strong>
+        <br><small>Perfect for couples</small>
+      </div>
+      <div class="combo-card">
+        <h3>👨‍👩‍👧‍👦 Family Fun Day</h3>
+        <p>4 Movie Tickets + Unlimited Arcade for Kids (1hr) + Family Meal</p>
+        <strong style="color:var(--gold); font-size:1.4rem;">₦22,000</strong>
+        <br><small>Make memories together</small>
+      </div>
+      <div class="combo-card">
+        <h3>🎉 Private Screening</h3>
+        <p>Exclusive Hall Booking (up to 50 people) + Catering + Lounge Access</p>
+        <strong style="color:var(--gold); font-size:1.4rem;">From ₦85,000</strong>
+        <br><small>Birthdays • Corporate • Proposals</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENTS / RESERVATIONS -->
+  <section id="events" style="background:#111;">
+    <h2>Host Your Event at Mees Palace</h2>
+    <p style="text-align:center; max-width:700px; margin:0 auto 40px; font-size:1.2rem;">
+      Our Event Centre (capacity up to 1,000) is perfect for weddings, birthdays, corporate gatherings, and private movie screenings.
+    </p>
+    <div style="text-align:center;">
+      <a href="#" class="btn">Reserve Your Space Today</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <div id="contact" class="contact-bar">
+    📍 Plot 26494, Along Rayfield Resort Road, Jos, Plateau State<br>
+    ☎️ <strong>0906 649 1385</strong> &nbsp;&nbsp; 📧 meespalace1@gmail.com<br>
+    🕒 Open Daily: 10:00 AM – 10:00 PM
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Mees Palace Cinemas Jos. All Rights Reserved.</p>
+    <div class="social">
+      <a href="https://www.instagram.com/meespalacecinemas/" target="_blank">📷 Instagram</a>
+      <a href="https://www.facebook.com/MeesPalaceCinema/" target="_blank">📘 Facebook</a>
+    </div>
+  </footer>
+
+</body>
+</html>
